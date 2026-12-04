@@ -1,0 +1,6 @@
+{
+  "name": "ATTENDANCE.exe",
+  "description": "Futuristic college attendance calculator and 75% eligibility tracker for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
